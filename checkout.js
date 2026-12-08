@@ -8,7 +8,13 @@ function calcularSubtotal(itens) {
     return subtotal;
 }
 function contarItens(itens) {
-    return 0;
+    let quantidade = 0;
+
+    for(let item of itens) {
+        quantidade += item.quantidade;
+    }
+
+    return quantidade;
 }
 function aplicarCupom(subtotal, codigo) {
     let total = subtotal;
