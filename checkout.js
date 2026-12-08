@@ -51,3 +51,6 @@ const itens = [
 ];
 
 console.log(finalizarCompra(itens, "DESC10"));
+console.log(finalizarCompra(itens, "DESC20"));
+console.log(finalizarCompra(itens, "FRETEGRATIS "));
+console.log(finalizarCompra(itens, "INVALIDO"));
