@@ -1,0 +1,1 @@
+Situação-Problema: Checkout de um e-commerce em Colapso
