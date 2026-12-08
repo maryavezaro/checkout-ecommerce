@@ -15,9 +15,19 @@ function aplicarCupom(subtotal, codigo) {
 
     if (codigo === "DESC10") {
         total = subtotal * 0.90;
+    } else if (codigo === "DESC20" && subtotal >= 200.00) {
+        total = subtotal * 0.80;
+    } else if (codigo === "FRETEGRATIS") {
+        total = subtotal - 10;
+    }
+
+    if (total < 0) {
+        total = 0;
     }
     return total;
 }
+
+
 function finalizarCompra(itens, codigoCupom) {
     const subtotal = calcularSubtotal(itens);
     const total = aplicarCupom(subtotal, codigoCupom);
